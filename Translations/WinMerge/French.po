@@ -18,7 +18,7 @@ msgstr ""
 "Project-Id-Version: WinMerge\n"
 "Report-Msgid-Bugs-To: https://github.com/WinMerge/winmerge/issues/\n"
 "POT-Creation-Date: 2026-12-13 21:33+0000\n"
-"PO-Revision-Date: 2026-12-28 14:47-0500\n"
+"PO-Revision-Date: 2027-01-02 12:53-0500\n"
 "Last-Translator: t3chnob0y <t3chnob0y at outlook.com>\n"
 "Language-Team: French <winmerge-translate@lists.sourceforge.net>\n"
 "Language: fr\n"
@@ -526,22 +526,22 @@ msgstr "&Sélection rectangulaire"
 #. IDR_POPUP_IMGMERGEVIEW
 #: Merge.rc:329
 msgid "Size Mat&ching"
-msgstr ""
+msgstr "Ajustement de la &taille"
 
 #. IDR_POPUP_IMGMERGEVIEW, ID_IMG_SCALING_UP_NEAREST_INTEGER
 #: Merge.rc:332
 msgid "&Enlarge by Whole Number (Nearest Neighbor)"
-msgstr ""
+msgstr "&Agrandir par un facteur entier (plus proche voisin)"
 
 #. IDR_POPUP_IMGMERGEVIEW, ID_IMG_SCALING_UP_SMOOTH
 #: Merge.rc:333
 msgid "Enlarge to &Largest (Matched Filter)"
-msgstr ""
+msgstr "Agrandir à la plus &grande (filtre adapté)"
 
 #. IDR_POPUP_IMGMERGEVIEW, ID_IMG_SCALING_DOWN_MATCHED
 #: Merge.rc:334
 msgid "&Shrink to Smallest (Matched Filter)"
-msgstr ""
+msgstr "&Réduire à la plus petite (filtre adapté)"
 
 #. IDR_POPUP_IMGMERGEVIEW, ID_IMG_USEBACKCOLOR
 #: Merge.rc:336
@@ -8702,25 +8702,25 @@ msgstr "Page :"
 #: Merge.rc:5833
 msgctxt "ImgMergeFrame|LocationPane"
 msgid "Size Matching"
-msgstr ""
+msgstr "Ajustement de taille"
 
 #. IDS_SIZE_MATCHING_MODE_UP_NEAREST_INTEGER
 #: Merge.rc:5835
 msgctxt "ImgMergeFrame|LocationPane"
 msgid "Enlarge (Nearest)"
-msgstr ""
+msgstr "Agrandir (plus proche)"
 
 #. IDS_SIZE_MATCHING_MODE_UP_SMOOTH
 #: Merge.rc:5836
 msgctxt "ImgMergeFrame|LocationPane"
 msgid "Enlarge (Matched)"
-msgstr ""
+msgstr "Agrandir (adapté)"
 
 #. IDS_SIZE_MATCHING_MODE_DOWN_MATCHED
 #: Merge.rc:5837
 msgctxt "ImgMergeFrame|LocationPane"
 msgid "Shrink (Matched)"
-msgstr ""
+msgstr "Réduire (adapté)"
 
 #. IDS_IMGCMP_STATUS_PT_RGBA_FMT
 #: Merge.rc:5838
